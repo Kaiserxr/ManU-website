@@ -387,3 +387,10 @@ a {
         padding: 20px 16px;
     }
 }
+
+/* Keyboard focus */
+
+a:focus-visible {
+    outline: 3px solid var(--gold);
+    outline-offset: 3px;
+}
