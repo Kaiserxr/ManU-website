@@ -394,3 +394,11 @@ a:focus-visible {
     outline: 3px solid var(--gold);
     outline-offset: 3px;
 }
+
+/* Respect the reduced motion setting */
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition: none !important;
+    }
+}
